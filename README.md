@@ -18,15 +18,15 @@ The modeling workflow is powered by Google Colab for transparent notebook execut
 
 ## Current Forward-Test Snapshot
 
-Latest generated date: **2026-12-09**
+Latest generated date: **2026-12-10**
 
 | Metric | Value |
 |---|---:|
 | Starting wealth | $100,000 |
-| Latest portfolio value | $133,084.85 |
-| Wealth gain | $33,084.85 |
-| Cumulative return | 32.15% |
-| Average daily return | 0.18% |
+| Latest portfolio value | $129,730.38 |
+| Wealth gain | $29,730.38 |
+| Cumulative return | 28.44% |
+| Average daily return | 0.16% |
 | Holdings | 10 stocks |
 | Sector rule | 2 stocks from each of 5 sectors |
 | Weight bounds | 5% minimum, 50% maximum per selected stock |
@@ -35,16 +35,16 @@ Latest generated date: **2026-12-09**
 
 | Stock | Sector | Weight | Holding Value |
 | --- | --- | --- | --- |
-| AMGN | Healthcare | 28.41% | $37,806.65 |
-| CME | Financials | 19.61% | $26,095.43 |
-| WMT | ConsumerStaples | 16.98% | $22,603.07 |
-| MU | Technology | 5.00% | $6,654.24 |
-| PSX | Energy | 5.00% | $6,654.24 |
-| AMD | Technology | 5.00% | $6,654.24 |
-| MO | ConsumerStaples | 5.00% | $6,654.24 |
-| APA | Energy | 5.00% | $6,654.24 |
-| LLY | Healthcare | 5.00% | $6,654.24 |
-| CB | Financials | 5.00% | $6,654.24 |
+| LLY | Healthcare | 32.10% | $41,646.85 |
+| CME | Financials | 17.29% | $22,428.24 |
+| WMT | ConsumerStaples | 15.61% | $20,249.66 |
+| MU | Technology | 5.00% | $6,486.52 |
+| ABBV | Healthcare | 5.00% | $6,486.52 |
+| PSX | Energy | 5.00% | $6,486.52 |
+| AMD | Technology | 5.00% | $6,486.52 |
+| MO | ConsumerStaples | 5.00% | $6,486.52 |
+| APA | Energy | 5.00% | $6,486.52 |
+| CB | Financials | 5.00% | $6,486.52 |
 
 ## Interactive Dashboard
 
