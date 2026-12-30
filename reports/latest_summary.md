@@ -1,12 +1,12 @@
 # Latest Portfolio Summary
 
-Latest refresh date: **2026-12-28**
+Latest refresh date: **2026-12-29**
 
 | Metric | Value |
 |---|---:|
-| Portfolio value | $134,987.63 |
-| Wealth gain | $34,987.63 |
-| Cumulative return | 34.63% |
+| Portfolio value | $135,316.04 |
+| Wealth gain | $35,316.04 |
+| Cumulative return | 34.96% |
 | Average daily return | 0.18% |
 | Holdings | 10 |
 | Sector rule | 2 stocks from each of 5 sectors |
@@ -16,16 +16,16 @@ Latest refresh date: **2026-12-28**
 
 | Stock | Sector | Weight | Holding Value |
 | --- | --- | --- | --- |
-| CB | Financials | 24.95% | $33,683.46 |
-| CME | Financials | 18.99% | $25,628.90 |
-| WMT | ConsumerStaples | 18.39% | $24,821.74 |
-| ABBV | Healthcare | 7.67% | $10,357.24 |
-| MO | ConsumerStaples | 5.00% | $6,749.38 |
-| AMGN | Healthcare | 5.00% | $6,749.38 |
-| PSX | Energy | 5.00% | $6,749.38 |
-| MU | Technology | 5.00% | $6,749.38 |
-| AMD | Technology | 5.00% | $6,749.38 |
-| TRGP | Energy | 5.00% | $6,749.38 |
+| CB | Financials | 30.04% | $40,646.72 |
+| CME | Financials | 16.76% | $22,675.83 |
+| WMT | ConsumerStaples | 15.51% | $20,987.56 |
+| ABBV | Healthcare | 7.69% | $10,411.12 |
+| PSX | Energy | 5.00% | $6,765.80 |
+| AMD | Technology | 5.00% | $6,765.80 |
+| TRGP | Energy | 5.00% | $6,765.80 |
+| MU | Technology | 5.00% | $6,765.80 |
+| AMGN | Healthcare | 5.00% | $6,765.80 |
+| MO | ConsumerStaples | 5.00% | $6,765.80 |
 
 ## Dashboard
 
